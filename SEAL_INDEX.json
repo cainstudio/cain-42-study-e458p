@@ -1,0 +1,17 @@
+{
+ "seals": {
+  "e458p-cause-set-2026-11-28": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e458p-cause-set-2026-11-28/",
+   "decision_id": "fd_58dae3a0cc8245d982a4d873",
+   "ip_flagged": 0,
+   "merkle_root": "bde380a68ffd1f77ba2203cba39081f02790c7b12c56b315696ce18ff55e58ec",
+   "restored_from_signed_seal": true,
+   "seal_label": "OMEGA-000000763",
+   "seal_number": 763,
+   "sealed_at": "2026-11-28T13:27:19Z",
+   "verdict": "ALLOWED",
+   "verifier": "recorded seal (entry restored from the signed seal file)"
+  }
+ }
+}
